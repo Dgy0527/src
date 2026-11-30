@@ -1,4 +1,6 @@
-# fscan(https://github.com/shadow1ng/fscan)
+# fscan
+
+# https://github.com/shadow1ng/fscan
 
 # go语言写的开源自动化内网综合漏洞扫描工具
 
