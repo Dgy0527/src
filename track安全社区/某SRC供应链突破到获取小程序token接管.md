@@ -7,7 +7,7 @@ https://bbs.zkaq.cn/t/32677.html#top
 # 通过指纹找到供应链系统,发现很多网站使用该系统
 
 # `xxx/system/druid/login.html` :任意找一个系统测试,进行目录扫描,发现存在druid,而且是弱口令admin、123456
-##
+## 若依(RuoYi)系统Druid弱口令漏洞
 
 # `xxx/system/druid/datasource.html` :把上述供应链测试漏洞直接去src网站测试,弱口令一样,拿下漏洞
 
